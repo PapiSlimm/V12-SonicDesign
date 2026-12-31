@@ -121,7 +121,7 @@ export const AudioReactiveCanvas: React.FC<Props> = ({ settings, audioSrc, curre
 
   return (
     <div ref={hostRef} style={{ width: '100%', height: '100%', position: 'relative' }}>
-      {status === 'loading' && <span style={{ position: 'absolute', left: 12, top: 12, fontSize: 18, fontFamily: 'monospace', color: '#a5b4fc', background: 'rgba(0,0,0,0.5)', padding: '4px 8px', borderRadius: 6 }}>Analysing audio…</span>}
+      {status === 'loading' && <span style={{ position: 'absolute', left: 12, top: 12, fontSize: 18, fontFamily: 'monospace', color: '#a5b4fc', background: 'rgba(0,0,0,0.5)', padding: '4px 8px', borderRadius: 6 }}>Analyzing audio…</span>}
       {status === 'error' && <span style={{ position: 'absolute', left: 12, top: 12, fontSize: 18, fontFamily: 'monospace', color: '#fca5a5', background: 'rgba(0,0,0,0.5)', padding: '4px 8px', borderRadius: 6 }}>Audio source unavailable</span>}
     </div>
   );
